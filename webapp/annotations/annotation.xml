@@ -1,0 +1,153 @@
+<edmx:Edmx xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" Version="4.0">
+    <edmx:Reference Uri="https://sap.github.io/odata-vocabularies/vocabularies/UI.xml">
+        <edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="UI"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata4/sap/zui_co_budget_report_v4/srvd/sap/zui_co_budget_report/0001/$metadata">
+        <edmx:Include Namespace="com.sap.gateway.srvd.zui_co_budget_report.v0001" Alias="SAP__self"/>
+    </edmx:Reference>
+    <edmx:DataServices>
+        <Schema xmlns="http://docs.oasis-open.org/odata/ns/edm" Namespace="local">
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType">
+                <Annotation Term="UI.FieldGroup" Qualifier="GeneratedGroup">
+                    <Record Type="UI.FieldGroupType">
+                        <PropertyValue Property="Data">
+                            <Collection>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="PlanningCategory"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="CompanyCode"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="CostCenter"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="FiscalPeriod"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="FiscalYear"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="GLAccount"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="GLAccountHierarchy"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="GLAccountGroup"/>
+                                    <PropertyValue Property="Value" Path="GLAccountGroup"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="ProfitCenter"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="Segment"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="CustomerGroup"/>
+                                    <PropertyValue Property="Value" Path="CustomerGroup"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="ProductGroup"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="PlanAmtCompCurr"/>
+                                    <PropertyValue Property="Value" Path="PlanAmtCompCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="BudgetAmtCompCurr"/>
+                                    <PropertyValue Property="Value" Path="BudgetAmtCompCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="CommitmentAmtCompCurr"/>
+                                    <PropertyValue Property="Value" Path="CommitmentAmtCompCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="ActualAmtCompCurr"/>
+                                    <PropertyValue Property="Value" Path="ActualAmtCompCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="AssignedAmtCompCurr"/>
+                                    <PropertyValue Property="Value" Path="AssignedAmtCompCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="AvailableAmtCompCurr"/>
+                                    <PropertyValue Property="Value" Path="AvailableAmtCompCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="CompanyCurrency"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="PlanAmtGlobalCurr"/>
+                                    <PropertyValue Property="Value" Path="PlanAmtGlobalCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="BudgetAmtGlobalCurr"/>
+                                    <PropertyValue Property="Value" Path="BudgetAmtGlobalCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="CommitmentAmtGlobalCurr"/>
+                                    <PropertyValue Property="Value" Path="CommitmentAmtGlobalCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="ActualAmtGlobalCurr"/>
+                                    <PropertyValue Property="Value" Path="ActualAmtGlobalCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="AssignedAmtGlobalCurr"/>
+                                    <PropertyValue Property="Value" Path="AssignedAmtGlobalCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="AvailableAmtGlobalCurr"/>
+                                    <PropertyValue Property="Value" Path="AvailableAmtGlobalCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="GlobalCurrency"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="FreelyDefinedCurrency"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="PlanAmtFreelyCurr"/>
+                                    <PropertyValue Property="Value" Path="PlanAmtFreelyCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="BudgetAmtFreelyCurr"/>
+                                    <PropertyValue Property="Value" Path="BudgetAmtFreelyCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="CommitmentAmtFreelyCurr"/>
+                                    <PropertyValue Property="Value" Path="CommitmentAmtFreelyCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="ActualAmtFreelyCurr"/>
+                                    <PropertyValue Property="Value" Path="ActualAmtFreelyCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="AssignedAmtFreelyCurr"/>
+                                    <PropertyValue Property="Value" Path="AssignedAmtFreelyCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Label" String="AvailableAmtFreelyCurr"/>
+                                    <PropertyValue Property="Value" Path="AvailableAmtFreelyCurr"/>
+                                </Record>
+                                <Record Type="UI.DataField">
+                                    <PropertyValue Property="Value" Path="Ledger"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.Facets">
+                    <Collection>
+                        <Record Type="UI.ReferenceFacet">
+                            <PropertyValue Property="ID" String="GeneratedFacet1"/>
+                            <PropertyValue Property="Label" String="General Information"/>
+                            <PropertyValue Property="Target" AnnotationPath="@UI.FieldGroup#GeneratedGroup"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>

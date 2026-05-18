@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="4.0" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" xmlns="http://docs.oasis-open.org/odata/ns/edm">
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMUNICATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="Communication"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PERSONALDATA',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.PersonalData.v1" Alias="PersonalData"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ANALYTICS',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Analytics.v1" Alias="Analytics"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_AGGREGATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Aggregation.V1" Alias="SAP__aggregation"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CAPABILITIES',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Capabilities.V1" Alias="SAP__capabilities"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CODELIST',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.CodeList.v1" Alias="SAP__CodeList"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="SAP__common"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CORE',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Core.V1" Alias="SAP__core"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HIERARCHY',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Hierarchy.v1" Alias="SAP__hierarchy"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HTML5',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.HTML5.v1" Alias="SAP__HTML5"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_MEASURES',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Measures.V1" Alias="SAP__measures"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ODM',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.ODM.v1" Alias="SAP__ODM"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PDF',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.PDF.v1" Alias="SAP__PDF"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_SESSION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Session.v1" Alias="SAP__session"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_SUPPORT',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Support.v1" Alias="SAP__support"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_UI',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="SAP__UI"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_VALIDATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Validation.V1" Alias="SAP__validation"/>
+    </edmx:Reference>
+    <edmx:DataServices>
+        <Schema Namespace="com.sap.gateway.srvd.zui_co_budget_report.v0001" Alias="SAP__self">
+            <Annotation Term="SAP__core.SchemaVersion" String="1.0.0"/>
+            <EntityType Name="ZC_CO_BudgetTrackingReportType">
+                <Key>
+                    <PropertyRef Name="PlanningCategory"/>
+                    <PropertyRef Name="CompanyCode"/>
+                    <PropertyRef Name="CostCenter"/>
+                    <PropertyRef Name="FiscalPeriod"/>
+                    <PropertyRef Name="FiscalYear"/>
+                    <PropertyRef Name="GLAccount"/>
+                    <PropertyRef Name="GLAccountHierarchy"/>
+                    <PropertyRef Name="GLAccountGroup"/>
+                    <PropertyRef Name="ProfitCenter"/>
+                    <PropertyRef Name="Segment"/>
+                    <PropertyRef Name="CustomerGroup"/>
+                    <PropertyRef Name="ProductGroup"/>
+                </Key>
+                <Property Name="PlanningCategory" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="CompanyCode" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="CostCenter" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="FiscalPeriod" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="FiscalYear" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="GLAccount" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="GLAccountHierarchy" Type="Edm.String" Nullable="false" MaxLength="20"/>
+                <Property Name="GLAccountGroup" Type="Edm.String" Nullable="false" MaxLength="14"/>
+                <Property Name="ProfitCenter" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="Segment" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="CustomerGroup" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="ProductGroup" Type="Edm.String" Nullable="false" MaxLength="9"/>
+                <Property Name="PlanAmtCompCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="BudgetAmtCompCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="CommitmentAmtCompCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="ActualAmtCompCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="AssignedAmtCompCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="AvailableAmtCompCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="CompanyCurrency" Type="Edm.String" Nullable="false" MaxLength="5"/>
+                <Property Name="PlanAmtGlobalCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="BudgetAmtGlobalCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="CommitmentAmtGlobalCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="ActualAmtGlobalCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="AssignedAmtGlobalCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="AvailableAmtGlobalCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="GlobalCurrency" Type="Edm.String" Nullable="false" MaxLength="5"/>
+                <Property Name="FreelyDefinedCurrency" Type="Edm.String" Nullable="false" MaxLength="5"/>
+                <Property Name="PlanAmtFreelyCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="BudgetAmtFreelyCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="CommitmentAmtFreelyCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="ActualAmtFreelyCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="AssignedAmtFreelyCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="AvailableAmtFreelyCurr" Type="Edm.Decimal" Nullable="false" Precision="23" Scale="variable"/>
+                <Property Name="CostCenterName" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="GLAccountName" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="Ledger" Type="Edm.String" Nullable="false" MaxLength="2"/>
+            </EntityType>
+            <EntityContainer Name="Container">
+                <EntitySet Name="ZC_CO_BudgetTrackingReport" EntityType="com.sap.gateway.srvd.zui_co_budget_report.v0001.ZC_CO_BudgetTrackingReportType"/>
+            </EntityContainer>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/PlanningCategory">
+                <Annotation Term="SAP__common.Label" String="Plan Category"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_planningcategory/0001;ps='srvd-zui_co_budget_report-0001';va='com.sap.gateway.srvd.zui_co_budget_report.v0001.et-zc_co_budgettrackingreport.planningcategory'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="Plan Category"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Plan Category"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=FCOM_CATEGORY"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/CompanyCode">
+                <Annotation Term="SAP__common.Label" String="Company Code"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_companycode/0001;ps='srvd-zui_co_budget_report-0001';va='com.sap.gateway.srvd.zui_co_budget_report.v0001.et-zc_co_budgettrackingreport.companycode'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="CoCd"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Company Code"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=BUKRS"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/CostCenter">
+                <Annotation Term="SAP__common.Label" String="Cost Center"/>
+                <Annotation Term="SAP__common.Text" Path="CostCenterName"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_costcenter/0001;ps='srvd-zui_co_budget_report-0001';va='com.sap.gateway.srvd.zui_co_budget_report.v0001.et-zc_co_budgettrackingreport.costcenter'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="Cost Ctr"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Cost Center"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=KOSTL"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/FiscalPeriod">
+                <Annotation Term="SAP__common.Label" String="Fiscal Period"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/FiscalYear">
+                <Annotation Term="SAP__common.Label" String="Fiscal Year"/>
+                <Annotation Term="SAP__common.IsDigitSequence"/>
+                <Annotation Term="SAP__common.Heading" String="Year"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Fiscal Year"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=GJAHR"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/GLAccount">
+                <Annotation Term="SAP__common.Label" String="GL Account"/>
+                <Annotation Term="SAP__common.Text" Path="GLAccountName"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_glaccount/0001;ps='srvd-zui_co_budget_report-0001';va='com.sap.gateway.srvd.zui_co_budget_report.v0001.et-zc_co_budgettrackingreport.glaccount'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="G/L"/>
+                <Annotation Term="SAP__common.QuickInfo" String="General Ledger Account"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=HKONT"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/GLAccountHierarchy">
+                <Annotation Term="SAP__common.Label" String="GL Account Hierarchy"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_glaccounthierarchy/0001;ps='srvd-zui_co_budget_report-0001';va='com.sap.gateway.srvd.zui_co_budget_report.v0001.et-zc_co_budgettrackingreport.glaccounthierarchy'/$metadata</String>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/ProfitCenter">
+                <Annotation Term="SAP__common.Label" String="Profit Center"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_profitcenter/0001;ps='srvd-zui_co_budget_report-0001';va='com.sap.gateway.srvd.zui_co_budget_report.v0001.et-zc_co_budgettrackingreport.profitcenter'/$metadata</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__common.Heading" String="Profit Ctr"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Profit Center"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=PRCTR"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/Segment">
+                <Annotation Term="SAP__common.Label" String="Segment"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_segment/0001;ps='srvd-zui_co_budget_report-0001';va='com.sap.gateway.srvd.zui_co_budget_report.v0001.et-zc_co_budgettrackingreport.segment'/$metadata</String>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/ProductGroup">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Material Group"/>
+                <Annotation Term="SAP__common.Heading" String="Matl Group"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=MATKL"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/PlanAmtCompCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="CompanyCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/BudgetAmtCompCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="CompanyCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/CommitmentAmtCompCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="CompanyCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/ActualAmtCompCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="CompanyCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/AssignedAmtCompCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="CompanyCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/AvailableAmtCompCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="CompanyCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/CompanyCurrency">
+                <Annotation Term="SAP__common.IsCurrency"/>
+                <Annotation Term="SAP__common.Label" String="Company Currency"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="Crcy"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Currency Key"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=WAERS"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/PlanAmtGlobalCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="GlobalCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/BudgetAmtGlobalCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="GlobalCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/CommitmentAmtGlobalCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="GlobalCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/ActualAmtGlobalCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="GlobalCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/AssignedAmtGlobalCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="GlobalCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/AvailableAmtGlobalCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="GlobalCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/GlobalCurrency">
+                <Annotation Term="SAP__common.IsCurrency"/>
+                <Annotation Term="SAP__common.Label" String="Global Currency"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="Crcy"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Currency Key"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=WAERS"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/FreelyDefinedCurrency">
+                <Annotation Term="SAP__common.IsCurrency"/>
+                <Annotation Term="SAP__common.Label" String="Freely Defined Currency"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Heading" String="Crcy"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Currency Key"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=WAERS"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/PlanAmtFreelyCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="FreelyDefinedCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/BudgetAmtFreelyCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="FreelyDefinedCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/CommitmentAmtFreelyCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="FreelyDefinedCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/ActualAmtFreelyCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="FreelyDefinedCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/AssignedAmtFreelyCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="FreelyDefinedCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/AvailableAmtFreelyCurr">
+                <Annotation Term="SAP__measures.ISOCurrency" Path="FreelyDefinedCurrency"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/Ledger">
+                <Annotation Term="SAP__common.Label" String="Ledger"/>
+                <Annotation Term="SAP__common.ValueListReferences">
+                    <Collection>
+                        <String>../../../../srvd_f4/sap/i_ledger/0001;ps='srvd-zui_co_budget_report-0001';va='com.sap.gateway.srvd.zui_co_budget_report.v0001.et-zc_co_budgettrackingreport.ledger'/$metadata</String>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType">
+                <Annotation Term="SAP__common.Label" String="Budget Tracking Report"/>
+                <Annotation Term="SAP__UI.HeaderInfo">
+                    <Annotation Term="SAP__core.Messages">
+                        <Collection>
+                            <Record>
+                                <PropertyValue Property="message" String="UI.HEADERINFO: TypeNamePlural is mandatory"/>
+                                <PropertyValue Property="severity" String="error"/>
+                            </Record>
+                        </Collection>
+                    </Annotation>
+                    <Record>
+                        <PropertyValue Property="TypeName" String="Budget Tracking Report"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__UI.LineItem">
+                    <Collection>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="GL Account Group"/>
+                            <PropertyValue Property="Value" Path="GLAccountGroup"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Plan in Comp.Curr"/>
+                            <PropertyValue Property="Value" Path="PlanAmtCompCurr"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/Medium"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Budget in Comp.Curr"/>
+                            <PropertyValue Property="Value" Path="BudgetAmtCompCurr"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/Medium"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Commitment in Comp.Curr"/>
+                            <PropertyValue Property="Value" Path="CommitmentAmtCompCurr"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/Medium"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Actual in Comp.Curr"/>
+                            <PropertyValue Property="Value" Path="ActualAmtCompCurr"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Assigned in Comp.Curr"/>
+                            <PropertyValue Property="Value" Path="AssignedAmtCompCurr"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Available in Comp.Curr"/>
+                            <PropertyValue Property="Value" Path="AvailableAmtCompCurr"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Plan in Global Curr"/>
+                            <PropertyValue Property="Value" Path="PlanAmtGlobalCurr"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Budget in Global Curr"/>
+                            <PropertyValue Property="Value" Path="BudgetAmtGlobalCurr"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Commitment in Global Curr"/>
+                            <PropertyValue Property="Value" Path="CommitmentAmtGlobalCurr"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Actual in Global Curr"/>
+                            <PropertyValue Property="Value" Path="ActualAmtGlobalCurr"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Assigned in Global Curr"/>
+                            <PropertyValue Property="Value" Path="AssignedAmtGlobalCurr"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Available in Global Curr"/>
+                            <PropertyValue Property="Value" Path="AvailableAmtGlobalCurr"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Cost Center"/>
+                            <PropertyValue Property="Value" Path="CostCenter"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Company Code"/>
+                            <PropertyValue Property="Value" Path="CompanyCode"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Fiscal Period"/>
+                            <PropertyValue Property="Value" Path="FiscalPeriod"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Fiscal Year"/>
+                            <PropertyValue Property="Value" Path="FiscalYear"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="GL Account"/>
+                            <PropertyValue Property="Value" Path="GLAccount"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="GL Account Hierarchy"/>
+                            <PropertyValue Property="Value" Path="GLAccountHierarchy"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Plan in Define Curr."/>
+                            <PropertyValue Property="Value" Path="PlanAmtFreelyCurr"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Budget in Define Curr."/>
+                            <PropertyValue Property="Value" Path="BudgetAmtFreelyCurr"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Commitment in Define Curr."/>
+                            <PropertyValue Property="Value" Path="CommitmentAmtFreelyCurr"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Actual in Define Curr."/>
+                            <PropertyValue Property="Value" Path="ActualAmtFreelyCurr"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Assigned in Define Curr."/>
+                            <PropertyValue Property="Value" Path="AssignedAmtFreelyCurr"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Available in Define Curr."/>
+                            <PropertyValue Property="Value" Path="AvailableAmtFreelyCurr"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Profit Center"/>
+                            <PropertyValue Property="Value" Path="ProfitCenter"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Segment"/>
+                            <PropertyValue Property="Value" Path="Segment"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Customer Group"/>
+                            <PropertyValue Property="Value" Path="CustomerGroup"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="SAP__UI.DataField">
+                            <PropertyValue Property="Label" String="Product Group"/>
+                            <PropertyValue Property="Value" Path="ProductGroup"/>
+                            <Annotation Term="SAP__UI.Importance" EnumMember="SAP__UI.ImportanceType/High"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__UI.SelectionFields">
+                    <Collection>
+                        <PropertyPath>PlanningCategory</PropertyPath>
+                        <PropertyPath>CompanyCode</PropertyPath>
+                        <PropertyPath>FiscalYear</PropertyPath>
+                        <PropertyPath>FiscalPeriod</PropertyPath>
+                        <PropertyPath>CostCenter</PropertyPath>
+                        <PropertyPath>GLAccountHierarchy</PropertyPath>
+                        <PropertyPath>GLAccount</PropertyPath>
+                        <PropertyPath>ProfitCenter</PropertyPath>
+                        <PropertyPath>Segment</PropertyPath>
+                        <PropertyPath>Ledger</PropertyPath>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.Container/ZC_CO_BudgetTrackingReport">
+                <Annotation Term="SAP__capabilities.SearchRestrictions">
+                    <Record>
+                        <PropertyValue Property="Searchable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.FilterRestrictions">
+                    <Record>
+                        <PropertyValue Property="RequiredProperties">
+                            <Collection>
+                                <PropertyPath>PlanningCategory</PropertyPath>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.InsertRestrictions">
+                    <Record>
+                        <PropertyValue Property="Insertable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.DeleteRestrictions">
+                    <Record>
+                        <PropertyValue Property="Deletable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.UpdateRestrictions">
+                    <Record>
+                        <PropertyValue Property="Updatable" Bool="false"/>
+                        <PropertyValue Property="QueryOptions">
+                            <Record>
+                                <PropertyValue Property="SelectSupported" Bool="true"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.Container">
+                <Annotation Term="SAP__CodeList.CurrencyCodes">
+                    <Record>
+                        <PropertyValue Property="Url" String="../../../../default/iwbep/common/0001/$metadata"/>
+                        <PropertyValue Property="CollectionPath" String="Currencies"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__common.ApplyMultiUnitBehaviorForSortingAndFiltering" Bool="true"/>
+                <Annotation Term="SAP__capabilities.FilterFunctions">
+                    <Collection>
+                        <String>eq</String>
+                        <String>ne</String>
+                        <String>gt</String>
+                        <String>ge</String>
+                        <String>lt</String>
+                        <String>le</String>
+                        <String>and</String>
+                        <String>or</String>
+                        <String>contains</String>
+                        <String>startswith</String>
+                        <String>endswith</String>
+                        <String>any</String>
+                        <String>all</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__support.TechnicalInfoLinks">
+                    <Record>
+                        <PropertyValue Property="Url" String="../../../../default/iwbep/common/0001/$metadata"/>
+                        <PropertyValue Property="FunctionImport" String="GetTechnicalInfoLinks"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.SupportedFormats">
+                    <Collection>
+                        <String>application/json</String>
+                        <String>application/pdf</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__PDF.Features">
+                    <Record>
+                        <PropertyValue Property="DocumentDescriptionReference" String="../../../../default/iwbep/common/0001/$metadata"/>
+                        <PropertyValue Property="DocumentDescriptionCollection" String="MyDocumentDescriptions"/>
+                        <PropertyValue Property="ArchiveFormat" Bool="true"/>
+                        <PropertyValue Property="Border" Bool="true"/>
+                        <PropertyValue Property="CoverPage" Bool="true"/>
+                        <PropertyValue Property="FitToPage" Bool="true"/>
+                        <PropertyValue Property="FontName" Bool="true"/>
+                        <PropertyValue Property="FontSize" Bool="true"/>
+                        <PropertyValue Property="HeaderFooter" Bool="true"/>
+                        <PropertyValue Property="IANATimezoneFormat" Bool="true"/>
+                        <PropertyValue Property="Margin" Bool="true"/>
+                        <PropertyValue Property="Padding" Bool="true"/>
+                        <PropertyValue Property="ResultSizeDefault" Int="20000"/>
+                        <PropertyValue Property="ResultSizeMaximum" Int="20000"/>
+                        <PropertyValue Property="Signature" Bool="true"/>
+                        <PropertyValue Property="TextDirectionLayout" Bool="true"/>
+                        <PropertyValue Property="Treeview" Bool="true"/>
+                        <PropertyValue Property="UploadToFileShare" Bool="true"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.KeyAsSegmentSupported"/>
+                <Annotation Term="SAP__capabilities.AsynchronousRequestsSupported"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/CostCenterName">
+                <Annotation Term="SAP__UI.Hidden"/>
+            </Annotations>
+            <Annotations Target="SAP__self.ZC_CO_BudgetTrackingReportType/GLAccountName">
+                <Annotation Term="SAP__UI.Hidden"/>
+            </Annotations>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>

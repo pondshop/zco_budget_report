@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="4.0" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" xmlns="http://docs.oasis-open.org/odata/ns/edm">
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMUNICATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="Communication"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PERSONALDATA',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.PersonalData.v1" Alias="PersonalData"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ANALYTICS',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Analytics.v1" Alias="Analytics"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_AGGREGATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Aggregation.V1" Alias="SAP__aggregation"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CAPABILITIES',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Capabilities.V1" Alias="SAP__capabilities"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CODELIST',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.CodeList.v1" Alias="SAP__CodeList"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="SAP__common"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CORE',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Core.V1" Alias="SAP__core"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HIERARCHY',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Hierarchy.v1" Alias="SAP__hierarchy"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HTML5',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.HTML5.v1" Alias="SAP__HTML5"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_MEASURES',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Measures.V1" Alias="SAP__measures"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ODM',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.ODM.v1" Alias="SAP__ODM"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PDF',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.PDF.v1" Alias="SAP__PDF"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_SESSION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Session.v1" Alias="SAP__session"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_SUPPORT',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Support.v1" Alias="SAP__support"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_UI',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="SAP__UI"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_VALIDATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Validation.V1" Alias="SAP__validation"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../../../srvd/sap/zui_co_budget_report/0001/$metadata">
+        <edmx:Include Namespace="com.sap.gateway.srvd.zui_co_budget_report.v0001" Alias="SAP__ParentService"/>
+    </edmx:Reference>
+    <edmx:DataServices>
+        <Schema Namespace="com.sap.gateway.srvd_f4.i_planningcategory.v0001" Alias="SAP__self">
+            <Annotation Term="SAP__core.SchemaVersion" String="1.0.0"/>
+            <EntityType Name="I_PlanningCategoryType">
+                <Key>
+                    <PropertyRef Name="PlanningCategory"/>
+                </Key>
+                <Property Name="PlanningCategory" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="PlanningCategory_Text" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="PlngCategoryApplicationType" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="ExchangeRateType" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="PlanDataUploadIsAllowed" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="CopyToPlngCategoryIsAllowed" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlanDataDeletionIsAllowed" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlanDataCompressionIsAllowed" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlanningCategoryUsage" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="PlanningCatIsForAvailyCtrl" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlngCatIsCommlProjMgmtBslnPlng" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlngCatIsCommlProjMgmtOngPlng" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlngCatIsForProdnCostOrdPlng" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlngCatIsForProdnCostMatlPlng" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlngCatIsForProdnCostSlsPlng" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlngCatIsForMaintOrdBslnPlng" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlngCatIsForMaintOrdOngPlng" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlngCatIsForMaintOrdEstPlng" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlngCatIsForSrvcDocBslnPlng" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlngCatIsForSrvcDocOngPlng" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlngCatIsForApplSpcfcPlngPrps1" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlngCatIsForApplSpcfcPlngPrps2" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="PlngCatIsForApplSpcfcPlngPrps3" Type="Edm.Boolean" Nullable="false"/>
+            </EntityType>
+            <EntityContainer Name="Container">
+                <EntitySet Name="I_PlanningCategory" EntityType="com.sap.gateway.srvd_f4.i_planningcategory.v0001.I_PlanningCategoryType"/>
+            </EntityContainer>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlanningCategory">
+                <Annotation Term="SAP__common.Text" Path="PlanningCategory_Text"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Plan Category"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=FCOM_CATEGORY"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlanningCategory_Text">
+                <Annotation Term="SAP__core.Computed"/>
+                <Annotation Term="SAP__common.Label" String="Category Description"/>
+                <Annotation Term="SAP__common.Heading" String="Planning Category Description"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Planning Category"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlngCategoryApplicationType">
+                <Annotation Term="SAP__common.IsDigitSequence"/>
+                <Annotation Term="SAP__common.Label" String="Application Type"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=FCOM_APPLICATION_TYPE"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/ExchangeRateType">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Exchange Rate Type"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=KURST"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlanningCategoryUsage">
+                <Annotation Term="SAP__common.IsDigitSequence"/>
+                <Annotation Term="SAP__common.Label" String="Category Usage"/>
+                <Annotation Term="SAP__common.Heading" String="Usage of the category"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=FCOM_CATEGORY_USAGE"/>
+            </Annotations>
+            <Annotations Target="SAP__ParentService.ZC_CO_BudgetTrackingReportType/PlanningCategory">
+                <Annotation Term="SAP__common.ValueListMapping">
+                    <Record>
+                        <PropertyValue Property="Label" String="Planning Category"/>
+                        <PropertyValue Property="CollectionPath" String="I_PlanningCategory"/>
+                        <PropertyValue Property="Parameters">
+                            <Collection>
+                                <Record Type="SAP__common.ValueListParameterInOut">
+                                    <PropertyValue Property="LocalDataProperty" PropertyPath="PlanningCategory"/>
+                                    <PropertyValue Property="ValueListProperty" String="PlanningCategory"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlanningCategory_Text"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlngCategoryApplicationType"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="ExchangeRateType"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlanDataUploadIsAllowed"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="CopyToPlngCategoryIsAllowed"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlanDataDeletionIsAllowed"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlanDataCompressionIsAllowed"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlanningCategoryUsage"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlanningCatIsForAvailyCtrl"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlngCatIsCommlProjMgmtBslnPlng"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlngCatIsCommlProjMgmtOngPlng"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlngCatIsForProdnCostOrdPlng"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlngCatIsForProdnCostMatlPlng"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlngCatIsForProdnCostSlsPlng"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlngCatIsForMaintOrdBslnPlng"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlngCatIsForMaintOrdOngPlng"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlngCatIsForMaintOrdEstPlng"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlngCatIsForSrvcDocBslnPlng"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlngCatIsForSrvcDocOngPlng"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlngCatIsForApplSpcfcPlngPrps1"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlngCatIsForApplSpcfcPlngPrps2"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlngCatIsForApplSpcfcPlngPrps3"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType">
+                <Annotation Term="SAP__common.Label" String="Planning Category"/>
+                <Annotation Term="SAP__common.SAPObjectNodeType">
+                    <Record>
+                        <PropertyValue Property="Name" String="PlanningCategory"/>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.Container/I_PlanningCategory">
+                <Annotation Term="SAP__capabilities.SearchRestrictions">
+                    <Record>
+                        <PropertyValue Property="Searchable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.InsertRestrictions">
+                    <Record>
+                        <PropertyValue Property="Insertable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.DeleteRestrictions">
+                    <Record>
+                        <PropertyValue Property="Deletable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.UpdateRestrictions">
+                    <Record>
+                        <PropertyValue Property="Updatable" Bool="false"/>
+                        <PropertyValue Property="QueryOptions">
+                            <Record>
+                                <PropertyValue Property="SelectSupported" Bool="true"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.Container">
+                <Annotation Term="SAP__common.ApplyMultiUnitBehaviorForSortingAndFiltering" Bool="true"/>
+                <Annotation Term="SAP__capabilities.FilterFunctions">
+                    <Collection>
+                        <String>eq</String>
+                        <String>ne</String>
+                        <String>gt</String>
+                        <String>ge</String>
+                        <String>lt</String>
+                        <String>le</String>
+                        <String>and</String>
+                        <String>or</String>
+                        <String>contains</String>
+                        <String>startswith</String>
+                        <String>endswith</String>
+                        <String>any</String>
+                        <String>all</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.SupportedFormats">
+                    <Collection>
+                        <String>application/json</String>
+                        <String>application/pdf</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__PDF.Features">
+                    <Record>
+                        <PropertyValue Property="DocumentDescriptionReference" String="../../../../default/iwbep/common/0001/$metadata"/>
+                        <PropertyValue Property="DocumentDescriptionCollection" String="MyDocumentDescriptions"/>
+                        <PropertyValue Property="ArchiveFormat" Bool="true"/>
+                        <PropertyValue Property="Border" Bool="true"/>
+                        <PropertyValue Property="CoverPage" Bool="true"/>
+                        <PropertyValue Property="FitToPage" Bool="true"/>
+                        <PropertyValue Property="FontName" Bool="true"/>
+                        <PropertyValue Property="FontSize" Bool="true"/>
+                        <PropertyValue Property="HeaderFooter" Bool="true"/>
+                        <PropertyValue Property="IANATimezoneFormat" Bool="true"/>
+                        <PropertyValue Property="Margin" Bool="true"/>
+                        <PropertyValue Property="Padding" Bool="true"/>
+                        <PropertyValue Property="ResultSizeDefault" Int="100"/>
+                        <PropertyValue Property="ResultSizeMaximum" Int="5000"/>
+                        <PropertyValue Property="Signature" Bool="true"/>
+                        <PropertyValue Property="TextDirectionLayout" Bool="true"/>
+                        <PropertyValue Property="Treeview" Bool="true"/>
+                        <PropertyValue Property="UploadToFileShare" Bool="true"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.KeyAsSegmentSupported"/>
+                <Annotation Term="SAP__capabilities.AsynchronousRequestsSupported"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlanDataUploadIsAllowed">
+                <Annotation Term="SAP__common.Label" String="Import Allowed"/>
+                <Annotation Term="SAP__common.Heading" String="By Importing Financial Plan Data"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Importing Financial Plan Data Allowed"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=FINS_PLAN_CAT_UPLOAD_ALLOWED"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/CopyToPlngCategoryIsAllowed">
+                <Annotation Term="SAP__common.Label" String="Copy Allowed"/>
+                <Annotation Term="SAP__common.Heading" String="By Copying Another Plan Category"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Copying Financial Plan Data into Category Allowed"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=FINS_PLAN_CAT_COPY_ALLOWED"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlanDataDeletionIsAllowed">
+                <Annotation Term="SAP__common.Label" String="Delete Allowed"/>
+                <Annotation Term="SAP__common.Heading" String="By Deleting Financial Plan Data"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Deleting Financial Plan Data into Category Allowed"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=FINS_PLAN_CAT_DELETE_ALLOWED"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlanDataCompressionIsAllowed">
+                <Annotation Term="SAP__common.Label" String="Compression Allowed"/>
+                <Annotation Term="SAP__common.Heading" String="By Compressing Financial Plan Data"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Compression of Financial Plan Data in Category Allowed"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=FINS_PLAN_CAT_COMPR_ALLOWED"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlanningCatIsForAvailyCtrl">
+                <Annotation Term="SAP__common.Label" String="AVC Active"/>
+                <Annotation Term="SAP__common.Heading" String="Category is used for Availability Control"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Plan Data Used for Availability Control"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=FCOM_PLAN_CAT_FOR_AVC"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlngCatIsCommlProjMgmtBslnPlng">
+                <Annotation Term="SAP__common.Label" String="Cat. for Baseline"/>
+                <Annotation Term="SAP__common.Heading" String="Category is used for baseline plan version"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Category is used for baseline plan version"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlngCatIsCommlProjMgmtOngPlng">
+                <Annotation Term="SAP__common.Label" String="Cat. for Ongoing"/>
+                <Annotation Term="SAP__common.Heading" String="Category is used for ongoing plan version"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Category is used for ongoing plan version"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlngCatIsForProdnCostOrdPlng">
+                <Annotation Term="SAP__common.Label" String="Cat. for Planord"/>
+                <Annotation Term="SAP__common.Heading" String="Category is used for order plan/preliminary costs"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Category is used for order plan/preliminary cost"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=FINS_PLAN_CAT_FOR_PLANORD"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlngCatIsForProdnCostMatlPlng">
+                <Annotation Term="SAP__common.Label" String="Cat. for mat st cost"/>
+                <Annotation Term="SAP__common.Heading" String="Category is used for material standard cost"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Category is used for material standard cost"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=FINS_PLAN_CAT_FOR_PREPLANORD"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlngCatIsForProdnCostSlsPlng">
+                <Annotation Term="SAP__common.Label" String="Cat. for Sales Ord"/>
+                <Annotation Term="SAP__common.Heading" String="Category is used for sales order cost estimate"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Category is used for sales order cost estimate"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=FCOM_PLAN_CAT_FOR_PREDICTION"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlngCatIsForMaintOrdBslnPlng">
+                <Annotation Term="SAP__common.Label" String="Baseline Cost"/>
+                <Annotation Term="SAP__common.Heading" String="Category is used for PM Order Baseline Planned Cost"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Category is used for Plant Maint. Order Baseline Plan. Cost"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlngCatIsForMaintOrdOngPlng">
+                <Annotation Term="SAP__common.Label" String="Planned Cost"/>
+                <Annotation Term="SAP__common.Heading" String="Category is used for PM Order Planned Cost"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Category is used for Plant Maintenance Order Planned Cost"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlngCatIsForMaintOrdEstPlng">
+                <Annotation Term="SAP__common.Label" String="Estimated Cost"/>
+                <Annotation Term="SAP__common.Heading" String="Category is used for PM Order Estimated Cost"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Category is used for Plant Maintenance Order Estimated Cost"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlngCatIsForSrvcDocBslnPlng">
+                <Annotation Term="SAP__common.Label" String="Baseline Planning"/>
+                <Annotation Term="SAP__common.Heading" String="Category is used for Service Document Baseline Planning"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Category is used for Service Document Baseline Planning"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlngCatIsForSrvcDocOngPlng">
+                <Annotation Term="SAP__common.Label" String="Ongoing Planning"/>
+                <Annotation Term="SAP__common.Heading" String="Category is used for Service Document Ongoing Planning"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Category is used for Service Document Ongoing Planning"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlngCatIsForApplSpcfcPlngPrps1">
+                <Annotation Term="SAP__common.Label" String="Purpose01"/>
+                <Annotation Term="SAP__common.Heading" String="Category is used for purpose 1"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Category is used for Appl. Type and Usage specific Purpose"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlngCatIsForApplSpcfcPlngPrps2">
+                <Annotation Term="SAP__common.Label" String="Purpose02"/>
+                <Annotation Term="SAP__common.Heading" String="Category is used for purpose 2"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Category is used for Appl. Type and Usage specific Purpose"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_PlanningCategoryType/PlngCatIsForApplSpcfcPlngPrps3">
+                <Annotation Term="SAP__common.Label" String="Purpose03"/>
+                <Annotation Term="SAP__common.Heading" String="Category is used for purpose 3"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Category is used for Appl. Type and Usage specific Purpose"/>
+            </Annotations>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>
