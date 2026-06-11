@@ -15,11 +15,12 @@ builder:
       configuration:
         target:
           destination: ED8
-          url: https://my433377.s4hana.cloud.sap
+          url: https://my433377-api.s4hana.cloud.sap
           authenticationType: reentranceTicket # SAML support for vscode
         app:
           name: ZCO_BUDGET_REP
           package: zdev_cloud
           transport: ED8K900215
+          client: 080
         exclude:
           - /test/

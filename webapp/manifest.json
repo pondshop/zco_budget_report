@@ -125,7 +125,7 @@
           "options": {
             "settings": {
               "contextPath": "/ZC_CO_BudgetTrackingReport",
-              "variantManagement": "Page",
+              "variantManagement": "Control",
               "navigation": {
                 "ZC_CO_BudgetTrackingReport": {
                   "detail": {
@@ -137,7 +137,12 @@
                 "@com.sap.vocabularies.UI.v1.LineItem": {
                   "tableSettings": {
                     "type": "GridTable",        
-                    "tableType": "GridTable"
+                    "personalization": {
+                            "column" : true,
+  	                        "sort" : false,
+  	                        "filter" : true, 
+                	          "group": true
+ 	                    }
                   }
                 }
               }
@@ -151,7 +156,10 @@
           "options": {
             "settings": {
               "editableHeaderContent": false,
-              "contextPath": "/ZC_CO_BudgetTrackingReport"
+              "contextPath": "/ZC_CO_BudgetTrackingReport",
+              "variantManagement": "Control",
+              "sectionLayout": "Tabs",
+              "useTextForNoDataMessages": true
             }
           }
         }
